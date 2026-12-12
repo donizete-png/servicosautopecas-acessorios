@@ -1,0 +1,21 @@
+SITE - AUTO PECAS E ACESSORIOS XAVIER LTDA
+
+Arquivos:
+- index.html: página inicial
+- sobre.html: página institucional
+- privacidade.html: política de privacidade
+- termos.html: termos de uso
+- assets/css/style.css: estilos personalizados
+- assets/img/auto-pecas-colagem.webp: imagem enviada pelo cliente
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra index.html no navegador.
+3. Para publicar, envie a pasta inteira para a hospedagem mantendo a estrutura.
+
+O site utiliza Bootstrap 5.3.3 e Bootstrap Icons via CDN; é necessária conexão com a internet para carregar esses recursos.
+
+Atenção:
+- Revise os textos legais com orientação jurídica e confirme os dados cadastrais antes de publicar.
+- O modelo não instala tags de Google Ads/Analytics. Configure conversões e consentimento de cookies conforme as ferramentas efetivamente usadas.
+- Confirme a disponibilidade de produtos, serviços, horários e condições diretamente com a empresa.
